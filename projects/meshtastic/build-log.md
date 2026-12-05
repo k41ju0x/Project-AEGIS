@@ -145,3 +145,7 @@ The user reported the selected battery arrived and was installed in the compact 
 ## 2026-12-05 — Battery-powered enclosed node
 
 User confirmed the LiPo battery was received and installed, the compact WisBlock Mini Box enclosure was closed, and AEGIS-MESH-01 boots and operates normally without USB-C power. The battery was charged until the device displayed 100%. These are user-observed functional and charge-indication results, not a calibrated capacity or endurance measurement. Exact pack SKU/capacity was not restated in this confirmation. Long-duration battery life, physical switch operation, sealed ingress resistance, and peer LoRa messaging remain unverified.
+
+## 2026-12-05 — Power behavior and endurance test planned
+
+User confirmed closed enclosure, installed LiPo, normal unplugged operation and charging to an indicated 100%. **Power controls:** physical side switch/button has not been connected/configured for on/off. User wakes the radio by briefly applying USB-C power, unplugs the cable, and it continues operating on battery. User reports successful shutdown through the Meshtastic phone app, but waking afterward requires USB-C. This is an accepted temporary limitation, not a validated hardware power switch. User plans to begin a battery endurance run on December 5; no exact start time, measured duration or remaining capacity supplied yet. Log future measured values separately. 24h fallback / 48h target remain unverified. Real two-node messaging and ingress sealing also pending.
