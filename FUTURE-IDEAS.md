@@ -1,6 +1,6 @@
 # 🧭 Project AEGIS — Future Ideas Backlog
 
-**Updated:** November 11, 2026  
+**Updated:** December 5, 2026  
 **Status:** Registry and backlog of active, delivered, ordered and parked projects. Number assignment alone is **not** approval to build, purchase hardware, or add a GitHub Projects board card.
 
 ## Numbering policy
@@ -17,7 +17,7 @@
 | AEG-002 | Meshtastic — RAK4631 | Kit delivered; USB and local telemetry passed | Planning [#2](https://github.com/k41ju0x/Project-AEGIS/issues/2), build [#5](https://github.com/k41ju0x/Project-AEGIS/issues/5) |
 | AEG-003 | Pwnagotchi | **Completed November 7, 2026**; optional follow-ups documented | [Issue #3](https://github.com/k41ju0x/Project-AEGIS/issues/3) · [Build journal](projects/pwnagotchi/docs/build-journal.md) |
 | AEG-004 | Portable LattePanda Remote Access Device | Original Sigma 32GB SSD + Wi-Fi bundle ordered; shipment pending | Portable headless\/GUI remote administration and assessment device; [issue #4](https://github.com/k41ju0x/Project-AEGIS/issues/4) |
-| AEG-005 | ESP32 Marauder Lab | Parked | [Scope](projects/esp32-marauder/README.md) |
+| AEG-005 | ESP32 Marauder Lab | **Completed December 5, 2026** — setup and recording workflow verified | [Scope](projects/esp32-marauder/README.md) |
 | AEG-006 | Tactical Control Terminal | v0.6 kiosk deployed; standalone v0.7 radio manager validated, Flask integration pending | [Issue #6](https://github.com/k41ju0x/Project-AEGIS/issues/6) |
 | AEG-007 | RFID/NFC Security Lab | Parked | [Notes](projects/rfid-nfc/README.md) |
 | AEG-008 | OpenWrt Rogue AP / DIY Wi-Fi Pineapple Lab | Parked | GL.iNet/OpenWrt controlled assessment and defenses; [notes](projects/openwrt-rogue-ap/README.md) |
@@ -38,7 +38,7 @@
 
 My **AEG-004 Portable LattePanda Remote Access Device** will be a portable, primarily headless authorized assessment/administration device, with a GUI available when needed. The original LattePanda Sigma 32GB with bundled SSD and Wi-Fi was ordered November 8, 2026; shipment was estimated at five weeks. It is the single planned LattePanda remote-access device. Potential future design research includes Kali on local storage, WireGuard or authenticated reverse-SSH, reliable recovery, logging, defensive detection testing, cooling and an external battery option. The previous eight-hour battery target is a **design goal, not a validated specification**.
 
-I am not planning a second remote-access platform. The newly assigned AEG-005 ESP32 Marauder and AEG-010 ESP32 GPS Wardriver are separate parked concepts. The Sigma hardware is already ordered; additional enclosure, power and accessory purchases remain deferred pending requirements and power planning.
+I am not planning a second remote-access platform. AEG-005 ESP32 Marauder and AEG-010 ESP32 GPS Wardriver are separate projects; the Marauder setup and recording workflow was completed December 5, 2026. The Sigma hardware is already ordered; additional enclosure, power and accessory purchases remain deferred pending requirements and power planning.
 
 ## Backlog management rules
 
@@ -55,4 +55,5 @@ I am not planning a second remote-access platform. The newly assigned AEG-005 ES
 - **AEG-002 + AEG-006:** RAK4631 delivered and initial USB/telemetry validation passed; integrate the already-tested radio manager into the Tactical Control Terminal Flask backend next.
 - **AEG-016:** Hardware received; companion build deferred.
 - **AEG-004:** Original Sigma 32GB bundle ordered, awaiting shipment; design and testing not started.
-- **AEG-005, AEG-007–AEG-015 and AEG-017–AEG-020:** Parked, without new procurement or GitHub Project board items.
+- **AEG-005:** Completed December 5, 2026; USB operation, WiFi reconnaissance, FAT32 SD recording and computer readback verified. Optional follow-ups are documented in its project README.
+- **AEG-007–AEG-015 and AEG-017–AEG-020:** Parked, without new procurement or GitHub Project board items.
