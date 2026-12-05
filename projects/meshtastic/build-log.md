@@ -149,3 +149,11 @@ User confirmed the LiPo battery was received and installed, the compact WisBlock
 ## 2026-12-05 — Power behavior and endurance test planned
 
 User confirmed closed enclosure, installed LiPo, normal unplugged operation and charging to an indicated 100%. **Power controls:** physical side switch/button has not been connected/configured for on/off. User wakes the radio by briefly applying USB-C power, unplugs the cable, and it continues operating on battery. User reports successful shutdown through the Meshtastic phone app, but waking afterward requires USB-C. This is an accepted temporary limitation, not a validated hardware power switch. User plans to begin a battery endurance run on December 5; no exact start time, measured duration or remaining capacity supplied yet. Log future measured values separately. 24h fallback / 48h target remain unverified. Real two-node messaging and ingress sealing also pending.
+
+## 2026-12-05 — Battery endurance test baseline (10:54 AM CST)
+
+**User-reported test start:** Saturday, December 5, 2026 at **10:54 AM CST (America/Chicago)**, immediately after unplugging USB-C. Meshtastic reported **98% battery** at baseline. Device is operating from installed rechargeable LiPo in closed enclosure. This is a live endurance test, **not a passed endurance result**. Actual battery pack SKU/capacity remains unverified in this entry.
+
+**Planned 12-hour sampling:** Dec 5 22:54 CST (12h); Dec 6 10:54 CST (24h); Dec 6 22:54 CST (36h); Dec 7 10:54 CST (48h). At each checkpoint record battery percentage, power status, any reset, OLED/GNSS/BLE operation, and whether a charge or USB connection occurred. No charging during test unless required for safety; note any interruptions.
+
+**Acceptance threshold:** 24h acceptable fallback; 48h preferred. Final runtime/battery drop and capacity conclusions remain pending. USB-C is currently used for wake after Meshtastic-app shutdown; physical side power control not yet implemented.
